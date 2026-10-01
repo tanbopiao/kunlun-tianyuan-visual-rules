@@ -1,0 +1,33 @@
+{
+  "title": "昆仑洞天视觉规范元规则 V1.0 (公开版)",
+  "rules": [
+    {
+      "id": "VISUAL.RATIO-9-16",
+      "rule": "9:16竖屏强制(1536x2560)"
+    },
+    {
+      "id": "VISUAL.UE5-RAYTRACING",
+      "rule": "UE5.7全局光追+伦勃朗侧光+强轮廓光"
+    },
+    {
+      "id": "VISUAL.PORTRA400",
+      "rule": "Kodak Portra400胶片质感"
+    },
+    {
+      "id": "VISUAL.COLOR-SCHEME",
+      "rule": "黑金/国风五色系: 冷白/赤金/玄黑/正红/青金"
+    },
+    {
+      "id": "VISUAL.AUTH-SYMBOL",
+      "rule": "画面注入确权符号Ω₀⊂⊙∞⊂Ω"
+    },
+    {
+      "id": "VISUAL.NEGATIVE-LIST",
+      "rule": "反向提示词: 穿模/畸形肢体/多余手指/现代元素/西方建筑/十字架/天使翅膀/水印/白发彩发/幼态娇媚/雄性化"
+    },
+    {
+      "id": "VISUAL.CONVERGENCE-95",
+      "rule": "自检收敛度≥95%"
+    }
+  ]
+}
