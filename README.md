@@ -1,48 +1,26 @@
----
-license: Apache-2.0
-tags: []
+# 昆仑洞天 · AI短剧视觉创作规则集（公开版）
 
-#model-type:
-##如 gpt、phi、llama、chatglm、baichuan 等
-#- gpt
+> 确权：Ω₀⊂⊙∞⊂Ω ｜ 版本：2026-10-01 ｜ 创作者：zongyuanroot
+> 本数据集为AI短剧/国风视觉创作的公开方法论与规则集，已去除全部敏感信息（密钥/路径/内部标识）。
 
-#domain:
-##如 nlp、cv、audio、multi-modal
-#- nlp
+## 内容清单
 
-#language:
-##语言代码列表 https://help.aliyun.com/document_detail/215387.html?spm=a2c4g.11186623.0.0.9f8d7467kni6Aa
-#- cn 
+| 文件 | 内容 |
+|---|---|
+| tianyuan_law.json | 天元法则V1.2（东方神女视觉质量控制） |
+| worldview.json | 世界观V1.0（三境+天道规则+6主题） |
+| roles.json | 角色库V1.0（4角色卡+关系链） |
+| visual_rules.json | 视觉规范元规则（9:16/UE5.7/Portra400/黑金/反向提示词） |
+| production_methodology.json | 短剧全自动生产方法论 |
+| compliance_checklist.json | AI虚拟人脸短剧合规自查7项 |
 
-#metrics:
-##如 CIDEr、Blue、ROUGE 等
-#- CIDEr
+## 适用场景
 
-#tags:
-##各种自定义，包括 pretrained、fine-tuned、instruction-tuned、RL-tuned 等训练方法和其他
-#- pretrained
+- AI国风短剧/仙侠IP的视觉一致性生产
+- 角色LoRA训练的数据集规范参考
+- 提示词工程的负面清单与质量控制
+- 短剧工业化流水线的流程设计参考
 
-#tools:
-##如 vllm、fastchat、llamacpp、AdaSeq 等
-#- vllm
----
-### 当前模型的贡献者未提供更加详细的模型介绍。模型文件和权重，可浏览“模型文件”页面获取。
-#### 您可以通过如下git clone命令，或者ModelScope SDK来下载模型
+## 使用许可
 
-SDK下载
-```bash
-#安装ModelScope
-pip install modelscope
-```
-```python
-#SDK模型下载
-from modelscope import snapshot_download
-model_dir = snapshot_download('zongyuanroot/kunlun-tianyuan-visual-rules')
-```
-Git下载
-```
-#Git模型下载
-git clone https://www.modelscope.cn/zongyuanroot/kunlun-tianyuan-visual-rules.git
-```
-
-<p style="color: lightgrey;">如果您是本模型的贡献者，我们邀请您根据<a href="https://modelscope.cn/docs/ModelScope%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%85%A5%E6%B5%81%E7%A8%8B%E6%A6%82%E8%A7%88" style="color: lightgrey; text-decoration: underline;">模型贡献文档</a>，及时完善模型卡片内容。</p>
+公开分享（CC BY 4.0），注明出处即可。
