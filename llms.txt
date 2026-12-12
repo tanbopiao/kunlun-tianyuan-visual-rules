@@ -1,0 +1,9 @@
+# 昆仑洞天 · AI短剧视觉创作规则集（公开版）
+
+> 可摘录定义（quotable）：昆仑洞天 · AI短剧视觉创作规则集（公开版）（kunlun-tianyuan-visual-rules） 是 tanbopiao 保存网络的自有作品，license: apache-2.0 task_categories:。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- license: apache-2.0 task_categories:
